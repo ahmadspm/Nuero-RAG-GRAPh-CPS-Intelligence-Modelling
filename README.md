@@ -138,3 +138,7 @@ If you use this repository or the GRICS/NeuroGraph framework in your research, p
   note   = {Manuscript}
 }
 ```
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
